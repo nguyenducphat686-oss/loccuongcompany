@@ -1,0 +1,254 @@
+{
+  "categories": [
+    "Máy nghiền bi",
+    "Má, nón & búa nghiền",
+    "Tấm lót máy nghiền",
+    "Bi nghiền",
+    "Tấm ghi & sàng",
+    "Phụ tùng chịu mài mòn"
+  ],
+  "products": [
+    {
+      "id": "may-nghien-bi",
+      "name": "Máy nghiền bi",
+      "category": "Máy nghiền bi",
+      "image": "/images/gallery/may-nghien-bi-xam.webp",
+      "summary": "Máy nghiền bi hoàn thiện, sơn phủ, đặt trên bệ đỡ chắc chắn.",
+      "description": "Máy nghiền bi có thân nghiền, vành răng truyền động và bệ đỡ. Vui lòng liên hệ để trao đổi về kích thước, công suất và cấu hình phù hợp với nhu cầu sản xuất của bạn.",
+      "specs": [
+        {
+          "label": "Loại thiết bị",
+          "value": "Máy nghiền bi"
+        },
+        {
+          "label": "Kích thước, công suất",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "may-nghien-bi-dong-co",
+      "name": "Máy nghiền bi lắp động cơ, hộp giảm tốc",
+      "category": "Máy nghiền bi",
+      "image": "/images/gallery/may-nghien-bi-dong-co.webp",
+      "summary": "Bộ máy nghiền bi kèm động cơ, hộp giảm tốc và bệ đỡ, sẵn sàng lắp đặt.",
+      "description": "Bộ truyền động gồm động cơ, hộp giảm tốc và vành răng dẫn động thân máy nghiền. Liên hệ để được tư vấn cấu hình theo yêu cầu.",
+      "specs": [
+        {
+          "label": "Bao gồm",
+          "value": "Động cơ, hộp giảm tốc, bệ đỡ"
+        },
+        {
+          "label": "Thông số chi tiết",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "ma-nghien",
+      "name": "Má nghiền (tấm má hàm)",
+      "category": "Má, nón & búa nghiền",
+      "image": "/images/gallery/ma-nghien-treo.webp",
+      "summary": "Má nghiền có rãnh răng, đúc theo mẫu cho máy nghiền hàm.",
+      "description": "Má nghiền (tấm má hàm) dạng rãnh răng, chịu mài mòn, sản xuất theo mẫu hoặc bản vẽ của khách hàng. Gửi mã máy hoặc mẫu cũ để được tư vấn.",
+      "specs": [
+        {
+          "label": "Ứng dụng",
+          "value": "Máy nghiền hàm"
+        },
+        {
+          "label": "Gia công",
+          "value": "Theo mẫu / bản vẽ"
+        },
+        {
+          "label": "Vật liệu, kích thước",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "ma-nghien-dang-o",
+      "name": "Má nghiền dạng ô",
+      "category": "Má, nón & búa nghiền",
+      "image": "/images/gallery/ma-nghien-xuong.webp",
+      "summary": "Má nghiền mặt ô lõm, cạnh răng cưa, xếp chồng tại xưởng.",
+      "description": "Tấm má nghiền mặt dạng ô, cạnh răng cưa. Sản phẩm được đúc theo mẫu; liên hệ để được báo giá theo kích thước và vật liệu yêu cầu.",
+      "specs": [
+        {
+          "label": "Ứng dụng",
+          "value": "Máy nghiền"
+        },
+        {
+          "label": "Kích thước, vật liệu",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "non-nghien",
+      "name": "Nón nghiền",
+      "category": "Má, nón & búa nghiền",
+      "image": "/images/gallery/non-nghien.webp",
+      "summary": "Nón nghiền đúc nguyên khối dùng cho máy nghiền nón.",
+      "description": "Nón nghiền đúc dạng côn, sản xuất theo mẫu hoặc bản vẽ. Liên hệ để trao đổi về kích thước và vật liệu.",
+      "specs": [
+        {
+          "label": "Ứng dụng",
+          "value": "Máy nghiền nón"
+        },
+        {
+          "label": "Gia công",
+          "value": "Theo mẫu / bản vẽ"
+        }
+      ]
+    },
+    {
+      "id": "bua-nghien",
+      "name": "Búa nghiền",
+      "category": "Má, nón & búa nghiền",
+      "image": "/images/gallery/bua-nghien.webp",
+      "summary": "Búa nghiền có lỗ lắp trục, nhiều kiểu dáng theo mẫu máy.",
+      "description": "Búa nghiền đúc có lỗ lắp trục, sản xuất theo mẫu của từng loại máy. Gửi mẫu cũ hoặc bản vẽ để được tư vấn.",
+      "specs": [
+        {
+          "label": "Ứng dụng",
+          "value": "Máy nghiền búa"
+        },
+        {
+          "label": "Kích thước, vật liệu",
+          "value": "Theo yêu cầu đặt hàng"
+        }
+      ]
+    },
+    {
+      "id": "tam-lot-may-nghien",
+      "name": "Tấm lót máy nghiền",
+      "category": "Tấm lót máy nghiền",
+      "image": "/images/gallery/tam-lot-may-2000.webp",
+      "summary": "Tấm lót chịu mài mòn cho máy nghiền, gia công theo mẫu và kích thước máy của khách hàng.",
+      "description": "Tấm lót được sản xuất theo mẫu hoặc bản vẽ do khách hàng cung cấp, có lỗ bắt định vị để lắp đặt vào thân máy nghiền. Vui lòng gửi mã máy, bản vẽ hoặc mẫu cũ để được tư vấn và báo giá chính xác.",
+      "specs": [
+        {
+          "label": "Ứng dụng",
+          "value": "Máy nghiền"
+        },
+        {
+          "label": "Gia công",
+          "value": "Theo mẫu / bản vẽ khách hàng"
+        },
+        {
+          "label": "Vật liệu, kích thước",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "tam-lot-dang-thanh",
+      "name": "Tấm lót dạng thanh – khối",
+      "category": "Tấm lót máy nghiền",
+      "image": "/images/gallery/tam-lot-xep.webp",
+      "summary": "Các tấm lót dạng thanh, khối có lỗ lắp bu lông, xếp bó gọn gàng để vận chuyển.",
+      "description": "Nhóm sản phẩm tấm lót dạng thanh và khối dùng cho các vị trí chịu va đập, mài mòn. Sản phẩm được bó chặt, đánh dấu để dễ nhận biết khi giao hàng.",
+      "specs": [
+        {
+          "label": "Ứng dụng",
+          "value": "Lót thiết bị nghiền, chịu mài mòn"
+        },
+        {
+          "label": "Quy cách",
+          "value": "Theo yêu cầu đặt hàng"
+        }
+      ]
+    },
+    {
+      "id": "bi-nghien",
+      "name": "Bi nghiền",
+      "category": "Bi nghiền",
+      "image": "/images/gallery/bi-nghien.webp",
+      "summary": "Bi nghiền đóng thùng phuy chắc chắn, thuận tiện vận chuyển và xuất hàng.",
+      "description": "Bi nghiền dùng cho máy nghiền bi trong các nhà máy. Sản phẩm được đóng gói trong thùng phuy để bảo quản và vận chuyển an toàn. Liên hệ để biết đường kính và mác vật liệu phù hợp với thiết bị của bạn.",
+      "specs": [
+        {
+          "label": "Đóng gói",
+          "value": "Thùng phuy"
+        },
+        {
+          "label": "Đường kính, vật liệu",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "tam-ghi",
+      "name": "Tấm ghi",
+      "category": "Tấm ghi & sàng",
+      "image": "/images/gallery/gia-cong-luoi.webp",
+      "summary": "Tấm ghi có các khe thoát liệu, xếp chồng ngay ngắn sau khi gia công hoàn thiện.",
+      "description": "Tấm ghi dạng khung khe, được hoàn thiện bề mặt và xếp chồng để kiểm tra, đóng gói. Sản xuất theo kích thước và kiểu khe do khách hàng yêu cầu.",
+      "specs": [
+        {
+          "label": "Kiểu dáng",
+          "value": "Dạng khung có khe"
+        },
+        {
+          "label": "Kích thước, vật liệu",
+          "value": "Theo yêu cầu đặt hàng"
+        }
+      ]
+    },
+    {
+      "id": "tam-sang-duc-lo",
+      "name": "Tấm sàng đục lỗ",
+      "category": "Tấm ghi & sàng",
+      "image": "/images/gallery/thung-tam-lot.webp",
+      "summary": "Tấm sàng đục lỗ dạng cong, dùng cho các thiết bị phân loại, thoát liệu.",
+      "description": "Tấm sàng đục lỗ được tạo hình cong theo thiết bị. Đường kính lỗ, bước lỗ và độ cong được sản xuất theo bản vẽ khách hàng.",
+      "specs": [
+        {
+          "label": "Kiểu dáng",
+          "value": "Tấm cong đục lỗ"
+        },
+        {
+          "label": "Kích thước lỗ, vật liệu",
+          "value": "Theo bản vẽ"
+        }
+      ]
+    },
+    {
+      "id": "phu-tung-chiu-mon",
+      "name": "Phụ tùng chịu mài mòn",
+      "category": "Phụ tùng chịu mài mòn",
+      "image": "/images/gallery/phu-tung-mon.webp",
+      "summary": "Chi tiết, phụ tùng thép có lỗ lắp, gia công theo mẫu cho nhiều loại thiết bị.",
+      "description": "Các chi tiết phụ tùng chịu mài mòn nhiều hình dạng khác nhau, sản xuất theo mẫu. Gửi hình ảnh hoặc mẫu cũ để chúng tôi tư vấn phương án sản xuất.",
+      "specs": [
+        {
+          "label": "Gia công",
+          "value": "Theo mẫu / bản vẽ"
+        },
+        {
+          "label": "Quy cách",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    },
+    {
+      "id": "chi-tiet-cong-co-lo",
+      "name": "Chi tiết thép dạng cong có lỗ",
+      "category": "Phụ tùng chịu mài mòn",
+      "image": "/images/gallery/chi-tiet-cong-co-lo.webp",
+      "summary": "Chi tiết thép dạng cong có lỗ bắt vít, xếp thùng sau gia công.",
+      "description": "Chi tiết thép dạng cong có lỗ định vị, sản xuất theo mẫu. Liên hệ để được tư vấn quy cách phù hợp.",
+      "specs": [
+        {
+          "label": "Gia công",
+          "value": "Theo mẫu / bản vẽ"
+        },
+        {
+          "label": "Quy cách",
+          "value": "Liên hệ để được tư vấn"
+        }
+      ]
+    }
+  ]
+}
